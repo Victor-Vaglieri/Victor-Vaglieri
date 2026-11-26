@@ -7,6 +7,8 @@ Building backend systems, intelligent applications, and automated data pipelines
 
 - **[NFSe SaaS Platform](https://github.com/Victor-Vaglieri/NFSe-Plat)** (SaaS & Multitenant Architecture): Developing a platform for automated fiscal document management, PDF extraction, and OCR processing. Built with FastAPI/Python, Java 21/Spring Boot, Next.js 14, and PostgreSQL.
 
+- **[PNCP Data Pipeline](https://github.com/Victor-Vaglieri/PNCP-Data-Pipeline)** (Data Engineering & Medallion Architecture): Developing an end-to-end data pipeline to collect, transform, and analyze Brazilian public procurement data. Implements Bronze, Silver, and Gold layers with Python, Pandas, PySpark, Delta Lake, PostgreSQL, and Apache Airflow. Includes Docker-based orchestration, data quality checks, automated testing, and GitHub Actions CI.
+
 ## Recently Completed Projects
 
 - **[Empório da Música — AI Customer Support Agent](https://github.com/Victor-Vaglieri/emporium-music)** (Agentic AI & Business Logic): Built a Python conversational AI agent using LangGraph ReAct and LangChain tools. Implements deterministic business rules for product catalog queries, pricing, PIX discounts, installments, order verification, and post-sale policies. Integrates configurable Gemini/Groq providers, SQLite, PDF policy extraction, and 23 automated pytest tests.
@@ -19,11 +21,11 @@ Building backend systems, intelligent applications, and automated data pipelines
 
 - **Back-end & Architecture:** Python, Java 21, Spring Boot 3, Node.js, TypeScript, Go, FastAPI, REST APIs, Microservices, Event-Driven Architecture, SaaS Multitenancy.
 
-- **AI & Data Engineering:** LangGraph, LangChain, LLM Agents, Tool Calling, RAG, Gemini, Groq, Ollama, ChromaDB, Playwright, Pydantic, Pandas, OCR, ETL Pipelines.
+- **AI & Data Engineering:** LangGraph, LangChain, LLM Agents, RAG, Gemini, Groq, Ollama, ChromaDB, Pandas, PySpark, Delta Lake, Apache Airflow, Parquet, ETL Pipelines, Pydantic.
 
 - **Databases & Messaging:** PostgreSQL, MySQL, SQLite, Redis, Redis Streams, MongoDB.
 
-- **DevOps & Infrastructure:** Docker, Kubernetes (k3d), Helm, Skaffold, GitHub Actions, GCP, AWS, Prometheus, Grafana.
+- **DevOps & Infrastructure:** Docker, Docker Compose, Kubernetes (k3d), Helm, Skaffold, GitHub Actions, GCP, AWS, Prometheus, Grafana.
 
 - **Front-end:** Next.js 14, React, TypeScript, Tailwind CSS.
 
