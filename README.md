@@ -29,8 +29,6 @@ Building backend systems, intelligent applications, and automated data pipelines
 
 - **Front-end:** Next.js 14, React, TypeScript, Tailwind CSS.
 
-## My Skill Set
-
 
 ## My Skill Set
 
